@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inscriptions — Jeux de l’UPN</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="navwrap">
+      <div class="brand">
+        <span>🏟️ Projet Web</span>
+        <span class="badge">M2 STAPS MOS</span>
+      </div>
+      <nav aria-label="Navigation principale">
+        <a href="index.html" class="">Présentation</a>
+<a href="evenement.html" class="">Événement</a>
+<a href="programme.html" class="">Programme</a>
+<a href="pratiques.html" class="">Infos pratiques</a>
+<a href="inscriptions.html" class="active">Inscriptions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="card">
+  <h1>Inscriptions</h1>
+  <p>Formulaire d’inscription (exemple). Ce formulaire est volontairement simple et ne nécessite pas de base de données.</p>
+
+  <form class="form" action="#" method="post">
+    <div>
+      <label for="nom">Nom & prénom</label>
+      <input id="nom" name="nom" type="text" placeholder="Ex. David Crunelle" required />
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="prenom.nom@exemple.com" required />
+      </div>
+      <div>
+        <label for="tel">Téléphone</label>
+        <input id="tel" name="tel" type="tel" placeholder="06 00 00 00 00" />
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label for="sport">Choix d’activité principale</label>
+        <select id="sport" name="sport" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option value="course">Course solidaire</option>
+          <option value="basket">Basket 3x3</option>
+          <option value="volley">Volley 4x4</option>
+        </select>
+      </div>
+      <div>
+        <label for="niveau">Niveau estimé</label>
+        <select id="niveau" name="niveau">
+          <option value="debutant">Débutant</option>
+          <option value="intermediaire">Intermédiaire</option>
+          <option value="avance">Avancé</option>
+        </select>
+      </div>
+    </div>
+
+    <div>
+      <label for="message">Message (optionnel)</label>
+      <textarea id="message" name="message" placeholder="Allergies, contraintes, souhait d'équipe, etc."></textarea>
+    </div>
+
+    <div>
+      <label>
+        <input type="checkbox" name="rgpd" required />
+        J’accepte que mes informations soient utilisées uniquement pour l’organisation de l’événement (exercice pédagogique).
+      </label>
+      <p class="small">Astuce : tu peux ajouter une case « droit à l’image » si tu veux.</p>
+    </div>
+
+    <button type="submit">Envoyer l’inscription</button>
+    <p class="small">NB : action="#" → le formulaire ne transmet pas réellement les données (site statique).</p>
+  </form>
+</section>
+
+  </main>
+
+  <footer>
+    <div>Projet de site statique — M2 STAPS MOS — Université Paris Nanterre (à adapter si besoin).</div>
+    <div>Images : Wikimedia Commons (licences dans la note IA).</div>
+  </footer>
+</body>
+</html>
